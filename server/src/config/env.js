@@ -1,6 +1,6 @@
 import 'dotenv/config'
 
-const required = ["SESSION_SECRET", "CLIENT_URL"]
+const required = ["SESSION_SECRET", "CLIENT_URL", "DATABASE_URL"]
 
 for (const name of required) {
   if (!process.env[name] || process.env[name].trim() === "") {
@@ -20,4 +20,5 @@ export const env = Object.freeze({
   nodeEnv: nodeEnv,
   clientUrl: process.env.CLIENT_URL,
   sessionSecret: process.env.SESSION_SECRET,
+  databaseUrl: process.env.DATABASE_URL,
 })
