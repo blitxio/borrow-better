@@ -2,9 +2,9 @@ import express from "express"
 
 const app = express()
 
-app.get('/health', (req, res) => {
+app.get('/api/health', (req, res) => {
   res.json({
-    server_on: true
+    status: "ok"
   })
 })
 
